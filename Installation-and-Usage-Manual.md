@@ -4,10 +4,10 @@ This guide will help you install and configure the MailCow provisioning module f
 
 ## Table of Contents
 
-1.  [Module Installation](#install)
-2.  [Configuration in MailCow (Getting the API Key)](#config-mailcow)
-3.  [Configuration in WHMCS](#config-whmcs)
-4.  [Usage and Workflow](#usage)
+1.  [Module Installation]
+2.  [Configuration in MailCow (Getting the API Key)]
+3.  [Configuration in WHMCS]
+4.  [Usage and Workflow]
 
 ## 1\. Module Installation
 
